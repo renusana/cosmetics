@@ -1,0 +1,316 @@
+/* Add style for home page */
+
+.hero-section {
+  height: 80vh;
+  width: 100%;
+  /* change this */
+  background: url("./images/bannerimg.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin-top: 20px;
+}
+
+.overlay-content {
+  text-align: center;
+  background: linear-gradient(45deg, #ff5f6d, #ffc371);
+  padding: 60px 80px;
+  border-radius: 20px;
+}
+
+.overlay-content h1 {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.overlay-content p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.banner-btn {
+  background: #ffb347;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 18px;
+}
+
+.banner-btn:hover {
+  color: red;
+  border: 2px solid slategrey;
+}
+
+@media (width: 320px) {
+  .hero-section {
+    height: auto;
+    margin-left: 0;
+    margin-top: 0;
+    padding: 30px 10px;
+  }
+
+  .overlay-content {
+    padding: 25px 15px;
+    border-radius: 14px;
+  }
+
+  .overlay-content h1 {
+    font-size: 28px;
+  }
+
+  .overlay-content p {
+    font-size: 13px;
+  }
+
+  .banner-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+@media (width: 1024px) {
+  .hero-section {
+    height: 75vh;
+    margin-left: 40px;
+  }
+
+  .overlay-content {
+    padding: 50px 60px;
+  }
+
+  .overlay-content h1 {
+    font-size: 52px;
+  }
+
+  .overlay-content p {
+    font-size: 18px;
+  }
+
+  .banner-btn {
+    font-size: 17px;
+    padding: 11px 22px;
+  }
+}
+@media (width: 768px) {
+  .hero-section {
+    height: 70vh;
+    margin-left: 0;
+    margin-top: 10px;
+    padding: 40px 20px;
+  }
+
+  .overlay-content {
+    padding: 40px 45px;
+    border-radius: 18px;
+  }
+
+  .overlay-content h1 {
+    font-size: 44px;
+  }
+
+  .overlay-content p {
+    font-size: 16px;
+  }
+
+  .banner-btn {
+    font-size: 16px;
+    padding: 10px 22px;
+  }
+}
+
+/* Subscribe Section Background */
+.subscribe-section {
+  width: 100%;
+  height: 350px;
+  background: url("./images/subscribebgimg.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin-top: 15px;
+
+}
+
+/* Purple Transparent Overlay */
+.subscribe-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(67, 67, 138, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 40px;
+}
+
+/* Heading */
+.subscribe-title {
+  color: white;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+/* Input + Button Box */
+.subscribe-box {
+  display: flex;
+  gap: 20px;
+}
+
+/* Email Input */
+.subscribe-input {
+  width: 350px;
+  height: 45px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  padding-left: 20px;
+  font-size: 14px;
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.subscribe-input::placeholder {
+  color: #ddd;
+}
+
+/* Subscribe Button */
+.subscribe-btn {
+  width: 250px;
+  height: 45px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(45deg, #ff9a00, #ff3b3b);
+  transition: 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  transform: scale(1.03);
+}
+/* Subscribe responsive */
+@media (width: 320px) {
+  .subscribe-section {
+    height: auto;
+    margin-top: 10px;
+  }
+
+  .subscribe-overlay {
+    padding: 30px 15px;
+  }
+
+  .subscribe-title {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  .subscribe-box {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .subscribe-input {
+    width: 100%;
+    height: 40px;
+    font-size: 13px;
+  }
+
+  .subscribe-btn {
+    width: 100%;
+    height: 40px;
+    font-size: 13px;
+  }
+}
+@media (width: 768px) {
+  .subscribe-section {
+    height: 300px;
+  }
+
+  .subscribe-overlay {
+    padding: 0 30px;
+  }
+
+  .subscribe-title {
+    font-size: 22px;
+    margin-bottom: 22px;
+  }
+
+  .subscribe-box {
+    gap: 15px;
+  }
+
+  .subscribe-input {
+    width: 300px;
+  }
+
+  .subscribe-btn {
+    width: 200px;
+  }
+}
+@media (width: 1024px) {
+  .subscribe-section {
+    height: 320px;
+  }
+
+  .subscribe-title {
+    font-size: 26px;
+  }
+
+  .subscribe-input {
+    width: 330px;
+  }
+
+  .subscribe-btn {
+    width: 230px;
+  }
+}
+
+.ingredient-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* 1024px */
+@media (max-width: 1024px) {
+  .ingredient-img {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+/* 768px */
+@media (max-width: 768px) {
+  .ingredient-img {
+    width: 130px;
+    height: 130px;
+  }
+}
+
+/* 320px */
+@media (max-width: 480px) {
+  .ingredient-img {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+/* Certifications Sections */
+.cert-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 15%;
+  object-fit: contain;
+}
+
+footer {
+  margin-left: 0 !important;
+}
+
+

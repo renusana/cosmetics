@@ -1,0 +1,89 @@
+/* Gift Sets page add style */
+.banner1-section {
+  margin-top: 80px !important;
+}
+
+.banner1-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;   /* prevent extra width */
+}
+
+.banner1-img {
+  width: 100%;       
+  height: 420px;
+  object-fit: cover;
+  filter: brightness(0.4);
+}
+
+/* Center text on image */
+.banner1-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner1-title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-left: 0;     /* <-- remove 800px push */
+}
+
+.banner1-title:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+@media (width: 320px) {
+  .banner1-section {
+    margin-top: 60px !important;
+  }
+
+  .banner1-img {
+    height: 220px;
+  }
+
+  .banner1-title {
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+  }
+}
+@media (width: 768px) {
+  .banner1-section {
+    margin-top: 70px !important;
+  }
+
+  .banner1-img {
+    height: 320px;
+  }
+
+  .banner1-title {
+    font-size: 2.4rem;
+    letter-spacing: 1px;
+  }
+}
+@media (width: 1024px) {
+  .banner1-section {
+    margin-top: 80px !important;
+  }
+
+  .banner1-img {
+    height: 380px;
+  }
+
+  .banner1-title {
+    font-size: 2.8rem;
+    letter-spacing: 1.2px;
+  }
+}
+
+footer {
+  margin-left: 0 !important;
+}
+

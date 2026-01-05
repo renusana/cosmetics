@@ -1,0 +1,26 @@
+/* Add Style for navbar section */
+
+/* Navbar base */
+.custom-nav {
+    background: linear-gradient(90deg, #7b0b2b, #b31b6c);
+    padding: 15px 0;
+}
+
+/* Default link */
+.nav-link {
+    font-size: 18px !important;
+    font-weight: bold;
+    letter-spacing: .5px;
+    color: #fff !important;
+}
+
+/* Hover */
+.nav-link:hover {
+    color: orange !important;
+}
+
+/* Active link */
+.nav-link.active {
+    color: orange !important;
+    border-bottom: 3px solid orange;
+}

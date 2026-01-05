@@ -1,0 +1,90 @@
+/* Ingredients page add style */
+.banner3-section {
+  margin-top: 80px !important;
+}
+
+.banner3-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  /* full viewport width */
+}
+
+.banner3-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  filter: brightness(0.4);
+}
+
+/* Center text on image */
+.banner3-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner3-title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.banner3-title:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+@media (width: 320px) {
+  .banner3-section {
+    margin-top: 60px !important;
+  }
+
+  .banner3-img {
+    height: 220px;
+  }
+
+  .banner3-title {
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+  }
+}
+@media (width: 768px) {
+  .banner3-section {
+    margin-top: 70px !important;
+  }
+
+  .banner3-img {
+    height: 320px;
+  }
+
+  .banner3-title {
+    font-size: 2.4rem;
+    letter-spacing: 1px;
+  }
+}
+@media (width: 1024px) {
+  .banner3-section {
+    margin-top: 80px !important;
+  }
+
+  .banner3-img {
+    height: 380px;
+  }
+
+  .banner3-title {
+    font-size: 2.8rem;
+    letter-spacing: 1.2px;
+  }
+}
+
+footer {
+  margin-left: 0 !important;
+}
+
+
